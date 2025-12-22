@@ -1,0 +1,25 @@
+{
+  "name": "jhon-syntax-highlight",
+  "displayName": "JHON syntax highlight",
+  "description": "Syntax highlight for JHON",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "jhon",
+      "aliases": ["JHON", "jhon"],
+      "extensions": [".jhon"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "jhon",
+      "scopeName": "source.jhon",
+      "path": "./syntaxes/jhon.tmLanguage.json"
+    }]
+  }
+}
