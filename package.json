@@ -1,14 +1,30 @@
 {
   "name": "jhon-syntax-highlight",
-  "displayName": "JHON syntax highlight",
-  "description": "Syntax highlight for JHON",
+  "displayName": "JHON (JinHui's Object Notation) Language Support",
+  "description": "Syntax highlighting for JHON (JinHui's Object Notation) - A flexible configuration format",
   "version": "0.0.1",
+  "publisher": "Jinhui-ZHANG",
   "engines": {
     "vscode": "^1.107.0"
   },
   "categories": [
     "Programming Languages"
   ],
+  "keywords": [
+    "jhon",
+    "syntax",
+    "highlighting",
+    "configuration",
+    "json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zjhken/jhon-syntax-highlight"
+  },
+  "bugs": {
+    "url": "https://github.com/zjhken/jhon-syntax-highlight/issues"
+  },
+  "homepage": "https://github.com/zjhken/jhon-syntax-highlight#readme",
   "contributes": {
     "languages": [{
       "id": "jhon",

@@ -1,65 +1,104 @@
-# jhon-syntax-highlight README
+# JHON Syntax Highlight
 
-This is the README for your extension "jhon-syntax-highlight". After writing up a brief description, we recommend including the following sections.
+> JHON === **JinHui's Object Notation** - A flexible configuration format
+
+## Overview
+
+JHON is a JSON-like configuration format with flexible syntax and enhanced readability. This VSCode extension provides syntax highlighting support for JHON files (`.jhon`).
 
 ## Features
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+- ✅ Full syntax highlighting for JHON files
+- ✅ Support for single-line (`//`) and multi-line (`/* */`) comments
+- ✅ Flexible separators (spaces, tabs, newlines, commas)
+- ✅ Support for nested objects and arrays
+- ✅ String literals (including multi-line strings with `"""`)
+- ✅ All JSON data types: strings, numbers, booleans, null
+- ✅ Escape sequences and Unicode support
 
-For example if there is an image subfolder under your extension project workspace:
+## JHON Syntax Example
 
-\!\[feature X\]\(images/feature-x.png\)
+```jhon
+// Application configuration
+app_name="ocean-note"
+version="1.0.0"
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+// Feature flags
+features=["markdown" "collaboration" "real-time"]
 
-## Requirements
+// Database configuration
+database={
+  host="localhost"
+  port=5432
+  name="mydb"
+  credentials=[
+    {user="admin" role="owner"}
+    {user="reader" role="readonly"}
+  ]
+}
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
+// Numeric settings
+max_file_size=1048576	timeout=30.5
 
-## Extension Settings
+debug=true
+log_level="info"
+```
 
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
+## Key Features of JHON
 
-For example:
+1. **Flexible Separators**: Use spaces, tabs, newlines, or commas to separate properties
+2. **Optional Quotes**: Keys can be quoted or unquoted
+3. **Comments**: Both single-line and multi-line comments supported
+4. **Nested Structures**: Support for objects and arrays with unlimited nesting depth
+5. **Multi-line Strings**: Use `"""` for multi-line string literals
+6. **JSON-compatible**: Can be converted to/from JSON
 
-This extension contributes the following settings:
+## Installation
 
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
+### From VSCode Marketplace
 
-## Known Issues
+Search for "JHON Language Support" in the VSCode extensions panel.
 
-Calling out known issues can help limit users opening duplicate issues against your extension.
+### Manual Installation
 
-## Release Notes
+1. Download the latest `.vsix` file from the [Releases](https://github.com/zjhken/jhon-syntax-highlight/releases) page
+2. Open VSCode
+3. Go to Extensions → Click the "..." menu → Install from VSIX...
+4. Select the downloaded file
 
-Users appreciate release notes as you update your extension.
+## Usage
 
-### 1.0.0
+Create a file with the `.jhon` extension and start writing JHON configuration. The extension will automatically provide syntax highlighting.
 
-Initial release of ...
+## File Association
 
-### 1.0.1
+The extension automatically associates `.jhon` files with the JHON language.
 
-Fixed issue #.
+## License
 
-### 1.1.0
+This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
 
-Added features X, Y, and Z.
+This means:
+- ✅ Free to use, modify, and distribute
+- ✅ All modifications must also be open source under GPL-3.0
+- ❌ Cannot be used in proprietary/closed-source software
+- ❌ Cannot be sublicensed with different terms
 
----
+See the [LICENSE](LICENSE) file for the full text.
 
-## Working with Markdown
+## Contributing
 
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
+Contributions are welcome! Please feel free to submit a Pull Request.
 
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
+## Support
 
-## For more information
+If you find any bugs or have feature requests, please open an issue on [GitHub Issues](https://github.com/zjhken/jhon-syntax-highlight/issues).
 
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
+## Author
 
-**Enjoy!**
+**Jinhui ZHANG** - [GitHub](https://github.com/zjhken)
+
+## Acknowledgments
+
+- VSCode Extension API
+- TextMate grammar system
