@@ -12,7 +12,7 @@ JHON is a JSON-like configuration format with flexible syntax and enhanced reada
 - ✅ Support for single-line (`//`) and multi-line (`/* */`) comments
 - ✅ Flexible separators (spaces, tabs, newlines, commas)
 - ✅ Support for nested objects and arrays
-- ✅ String literals (including multi-line strings with `"""`)
+- ✅ String literals (including raw strings with `r"..."` syntax)
 - ✅ All JSON data types: strings, numbers, booleans, null
 - ✅ Escape sequences and Unicode support
 
@@ -50,8 +50,30 @@ log_level="info"
 2. **Optional Quotes**: Keys can be quoted or unquoted
 3. **Comments**: Both single-line and multi-line comments supported
 4. **Nested Structures**: Support for objects and arrays with unlimited nesting depth
-5. **Multi-line Strings**: Use `"""` for multi-line string literals
+5. **Raw Strings**: Use Rust-style `r"..."` syntax for strings without escape sequences
+   - `r"text"` - basic raw string
+   - `r#"text with "quotes" "#` - raw string with quotes
+   - `r##"text with ## hashes"##` - add more `#` as needed
 6. **JSON-compatible**: Can be converted to/from JSON
+
+## Raw String Examples
+
+```jhon
+// Simple raw string
+simple=r"Hello, World!"
+
+// Raw string containing quotes
+with_quotes=r#"He said "Hello" to me"#
+
+// Multi-line raw string
+multiline=r#"This is a
+multi-line
+string without escaping"#
+
+// Raw string with special characters
+path=r"C:\Users\name\file.txt"
+regex=r#\d+\w+\s+#
+```
 
 ## Installation
 

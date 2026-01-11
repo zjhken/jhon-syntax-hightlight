@@ -84,19 +84,19 @@
 		"strings": {
 			"patterns": [
 				{
-					"name": "string.quoted.triple.jhon",
-					"begin": "\"\"\"",
-					"end": "\"\"\"",
-					"patterns": [
-						{
-							"name": "constant.character.escape.jhon",
-							"match": "\\\\."
-						},
-						{
-							"name": "constant.character.escape.unicode.jhon",
-							"match": "\\\\u[0-9a-fA-F]{4}"
+					"name": "string.quoted.raw.jhon",
+					"begin": "r(#*)\"",
+					"end": "\"\\1",
+					"beginCaptures": {
+						"0": {
+							"name": "punctuation.definition.string.begin.jhon"
 						}
-					]
+					},
+					"endCaptures": {
+						"0": {
+							"name": "punctuation.definition.string.end.jhon"
+						}
+					}
 				},
 				{
 					"name": "string.quoted.double.jhon",
